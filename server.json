@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.SHOGO860/lineages",
+  "title": "pipeverify",
+  "description": "Read-only check that a pipeline change left the data right: pass, review or block.",
+  "repository": {
+    "url": "https://github.com/SHOGO860/lineages",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/SHOGO860/lineages",
+  "version": "0.4.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "pipeverify",
+      "version": "0.4.0",
+      "runtimeHint": "uvx",
+      "transport": { "type": "stdio" },
+      "packageArguments": [
+        { "type": "positional", "value": "mcp" }
+      ]
+    }
+  ]
+}
